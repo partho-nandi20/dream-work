@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dream Work — Handmade Bracelets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand">
+          <div class="logo">DW</div>
+          <div>
+            <h1>Dream Work</h1>
+            <p>Handmade Bracelets & Crafts</p>
+          </div>
+        </div>
+        <a
+          href="https://www.facebook.com/share/16VjRj4v3e/"
+          class="fb-contact"
+          target="_blank"
+          >📩 Contact on Facebook</a
+        >
+      </header>
+
+      <section class="hero">
+        <div class="text">
+          <h2>Unique Handmade Bracelets Crafted with Love 💫</h2>
+          <p>Shop your favorite handmade designs — made just for you!</p>
+        </div>
+        <div class="actions">
+          <button class="btn" id="shopNowBtn">🛒 Shop Now</button>
+          <button class="btn ghost" id="addProductBtn">➕ Add Product</button>
+        </div>
+      </section>
+
+      <section class="main">
+        <div class="grid" id="productGrid">
+          <div class="card">
+            <div class="img-wrap"><img src="sris.jpg" alt="Bracelet" /></div>
+            <div class="meta">
+              <div class="title">Blue Stone Bracelet</div>
+              <div class="price">350 TAka</div>
+            </div>
+            <p class="tag">Handmade with love and premium stones.</p>
+            <div class="actions">
+              <button class="small">🛒 Add to Cart</button>
+              <button class="small">❤️ Wishlist</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="cart">
+          <h3>🛍️ Your Cart</h3>
+          <div class="cart-list"></div>
+          <div class="cart-ttl">
+            <span>Total</span>
+            <span id="total">$0</span>
+          </div>
+        </aside>
+      </section>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal" id="addProductModal">
+      <div class="modal-card">
+        <h3>Add New Product</h3>
+        <div class="form-row">
+          <input type="text" id="pname" placeholder="Product Name" />
+        </div>
+        <div class="form-row">
+          <input type="text" id="pprice" placeholder="Price" />
+        </div>
+        <div class="form-row">
+          <input type="text" id="pimg" placeholder="Image URL" />
+        </div>
+        <button class="btn" id="saveProduct">Save Product</button>
+      </div>
+    </div>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
